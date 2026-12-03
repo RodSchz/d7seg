@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Convierte codigo BCD a salidas para un display de 7 segmentos
 
 ## How to test
 
-Explain how to use your project
+Utilizar 4 entradas menos significativas y ver el resultado a la salida con display conectado
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Se requiere un LED display de 7 segmentos
